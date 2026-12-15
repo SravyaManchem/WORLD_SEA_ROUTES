@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive World Sea Routes</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <!-- Our CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🌍 World Maritime Sea Routes</h1>
+        <p>Explore major international shipping routes</p>
+    </header>
+
+    <main>
+        <section class="map-section">
+            <h2>Global Sea Routes Map</h2>
+            <div id="map"></div>
+            <p class="hint">Click on any highlighted sea route to see its details.</p>
+        </section>
+
+        <section class="details">
+            <h2>🚢 Route Information</h2>
+
+            <h3 id="routeName">Select a Sea Route</h3>
+
+            <p id="description">
+                Click a red line on the map to explore a shipping route.
+            </p>
+
+            <div class="info">
+                <p><b>Starting Port:</b> <span id="start"></span></p>
+                <p><b>Destination:</b> <span id="destination"></span></p>
+                <p><b>Oceans:</b> <span id="ocean"></span></p>
+                <p><b>Important Waterways:</b> <span id="waterways"></span></p>
+                <p><b>Importance:</b> <span id="importance"></span></p>
+                <p><b>Major Goods:</b> <span id="goods"></span></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Interactive World Maritime Routes Project</p>
+    </footer>
+
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Our JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
